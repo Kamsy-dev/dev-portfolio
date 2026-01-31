@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive portfolio template</title>
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Container for the whole page -->
+    <div class="container">
+
+        <!-- ================= HEADER / NAVIGATION ================= -->
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#aboutme">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#services">Services</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- ================= HERO SECTION ================= -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Hi am, Adrian</h1>
+                <h2>Web developer</h2>
+                <p>Trained Web developer with 5+ years experience</p>
+                <a href="#aboutme">About me</a>
+            </div>
+        </section>
+
+        <!-- ================= ABOUT SECTION ================= -->
+        <section class="about-section reveal" id="aboutme">
+            <!-- Profile / About image -->
+            <img src="images/converted_side-view-man-living-as-digital-nomad.png" alt="About Me Image">
+            
+            <!-- About text content -->
+            <div class="about-content">
+              <h2>About Me</h2>
+              <p>
+                Hello! I’m Adrian, a passionate web developer with a love for creating beautiful and functional websites. 
+                I enjoy turning ideas into reality through clean code, responsive design, and interactive user experiences.
+              </p>
+              <p>
+                When I’m not coding, I like exploring new technologies, learning about UI/UX design, 
+                and watching anime in my free time.
+              </p>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                 Neque, magnam molestias reprehenderit aperiam eius ex,
+                  soluta adipisci vel cupiditate 
+                ab quae molestiae inventore asperiores minima aut. Nulla iste ratione fuga.</p>
+              <!-- CV download button -->
+              <a href="cv-folder/" download>Get my CV</a> <!-- put your cv file in cv-folder and add the name of the file after cv-folder/ -->
+            </div>
+        </section>
+
+        <!-- ================= SERVICES SECTION ================= -->
+        <section class="services reveal" id="services">
+          <h2>My Services</h2>
+          <p class="subtitle">What I can do for you</p>
+
+          <div class="services-container">
+            <!-- Individual service card -->
+            <div class="service-card">
+              <img src="images/icon1.png" alt="Web Development Icon">
+              <h3>Web Development</h3>
+              <p>Building modern, responsive websites with clean code and great performance.</p>
+            </div>
+
+            <div class="service-card">
+              <img src="images/icon2.png" alt="UI/UX Icon">
+              <h3>UI/UX Design</h3>
+              <p>Designing user-friendly and visually appealing interfaces that delight users.</p>
+            </div>
+
+            <div class="service-card">
+              <img src="images/icon3.png" alt="SEO Icon">
+              <h3>SEO Optimization</h3>
+              <p>Improving website visibility and ranking on search engines with proven strategies.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= PROJECTS SECTION ================= -->
+        <section class="projects reveal" id="projects">
+              <h2>My Latest Projects</h2>
+              <p>some of my recent work</p>
+              <div class="project-grid">
+                <!-- Single project card -->
+                <div class="project-card">
+                     <img src="images/project1.jpg" alt="">
+                   <div class="overlay">
+                    <h3>Ecommerce site</h3>
+                    <p>interactive Ecommerce page</p>
+                    <a href="">Live demo</a>
+                   </div>
+                </div>
+
+                <div class="project-card">
+                     <img src="images/project2.jpg" alt="">
+                    <div class="overlay">
+                    <h3>Portfolio page</h3>
+                    <p>responsive portfolio page</p>
+                    <a href="">Live demo</a>
+                   </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="images/project3.jpg" alt="">
+                 <div class="overlay">
+                    <h3>Ecommerce website</h3>
+                    <p>interactive ecommerce website</p>
+                    <a href="">Live demo</a>
+                 </div>
+                </div>
+              </div>
+         </section>
+
+        <!-- ================= CONTACT SECTION ================= -->
+        <section class="contact reveal" id="contact">
+          <h2>Get In Touch</h2>
+          <p class="contact-intro">
+            Have a project in mind or want to book a session? Fill out the form below or reach me directly via email.
+          </p>
+          
+          <div class="contact-container">
+            <!-- Contact Info -->
+            <div class="contact-info">
+              <p><strong>Email:</strong> Adrian@example.com</p>
+              <p><strong>Phone:</strong> +1 (234) 567-890</p>
+              <p><strong>Location:</strong> New York, USA</p>
+            </div>
+
+            <!-- Contact Form -->
+            <form class="contact-form" action="https://formsubmit.co/janedoe@example.com" method="POST">
+              <input type="text" placeholder="Your Name" required>
+              <input type="email" placeholder="Your Email" required>
+              <textarea rows="5" placeholder="Your Message" required></textarea>
+
+              <!-- Hidden fields for form configuration -->
+              <input type="hidden" name="_subject" value="New message from your portfolio!">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="_template" value="box">
+
+              <button type="submit">Send Message</button>
+            </form>
+          </div>
+        </section>
+
+        <!-- ================= FOOTER ================= -->
+        <footer class="footer">
+          <div class="footer-container">
+            <!-- Column 1: About -->
+            <div class="footer-col">
+              <h3>MyBrand</h3>
+              <p>
+                Building modern, responsive websites with clean code and smooth user experiences.
+              </p>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col">
+              <h4>Quick Links</h4>
+              <ul>
+                <li><a href="#aboutme">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 3: Contact & Social -->
+            <div class="footer-col">
+              <h4>Contact</h4>
+              <p>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+              <p>Phone: +123 456 7890</p>
+              <div class="social-links">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer Bottom -->
+          <div class="footer-bottom">
+            <p>&copy; 2025 MyBrand. All Rights Reserved.</p>
+          </div>
+        </footer>
+
+    </div> <!-- End of container -->
+</body>
+ <!-- link to script.js -->
+ <script src="script.js"></script>
+</html>
